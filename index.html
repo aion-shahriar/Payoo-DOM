@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <!-- DaisyUI cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    
+
+</head>
+<body class="bg-slate-800">
+
+    <section class="max-w-md min-h-screen mx-auto py-6 bg-gray-200">
+
+
+        <header>
+            <nav class="flex justify-center items-center mt-6">
+                <div class="mt-10 relative flex justify-center items-center w-9/12 mb-10">
+                    <img class="w-48 absolute" src="./assets/bg.png" alt="">
+                    <img class="w-16" src="./assets/Group.png" alt="">
+                </div>
+            </nav>
+        </header>
+
+
+        <!-- login section -->
+        <div>
+            <div class="hero-content flex-col lg:flex-row-reverse">
+              <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+                <form class="card-body">
+                  <fieldset class="fieldset">
+                    <label class="label font-bold text-gray-900">Number</label>
+                    <input id="account-number" type="number" class="input" placeholder="Type your 11 digit number" required/>
+                    <label class="label font-bold text-gray-900">PIN</label>
+                    <input id="pin-number" type="text" class="input" placeholder="Type your 4 digit PIN" required/>
+                    <div><a class="link link-hover">Forgot password?</a></div>
+                    <button id="login-btn"class="btn border-none btn-neutral mt-4 bg-blue-600 hover:bg-sky-700 rounded-4xl outline-none">Login</button>
+                  </fieldset>
+                </form>
+              </div>
+            </div>
+          </div>
+
+    </section>
+
+
+
+    <script src="./script/login.js"></script>
+
+    
+    
+</body>
+</html>
